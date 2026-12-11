@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="RestfulBookerPostman" tests="24" time="9.807">
+  <testsuite name="Flow&amp;NFR / TC-AUT-001-CRUD" id="54c0eb9f-f49a-4b49-b04b-b5439e2056ea" timestamp="2026-12-07T05:05:34.262Z" tests="3" failures="0" errors="0" time="0.798">
+    <testcase name="TC-AUT-001 status 200" time="0.325" classname="FlowAmpNfrTcAut001Crud"/>
+    <testcase name="TC-AUT-001 token string tidak kosong" time="0.325" classname="FlowAmpNfrTcAut001Crud"/>
+    <testcase name="TC-AUT-001 Content-Type JSON" time="0.325" classname="FlowAmpNfrTcAut001Crud"/>
+  </testsuite>
+  <testsuite name="Flow&amp;NFR / TC-CRE-001-CRUD" id="1a2b6a4e-8669-4de0-9e6d-434be8a24313" timestamp="2026-12-07T05:05:34.262Z" tests="2" failures="0" errors="0" time="0.311">
+    <testcase name="TC-CRE-001 status 200" time="0.314" classname="FlowAmpNfrTcCre001Crud"/>
+    <testcase name="TC-CRE-001 get bookingid" time="0.314" classname="FlowAmpNfrTcCre001Crud"/>
+  </testsuite>
+  <testsuite name="Flow&amp;NFR / TC-GET-007-CRUD" id="a45d6da5-65bb-41cd-97c9-84854fb2bf40" timestamp="2026-12-07T05:05:34.262Z" tests="2" failures="0" errors="0" time="0.312">
+    <testcase name="TC-GET-007 status 200" time="0.315" classname="FlowAmpNfrTcGet007Crud"/>
+    <testcase name="TC-GET-007 json jsonSchema" time="0.315" classname="FlowAmpNfrTcGet007Crud"/>
+  </testsuite>
+  <testsuite name="Flow&amp;NFR / TC-UPD-001-CRUD" id="15701f93-3451-408e-855d-2bafaf85fad5" timestamp="2026-12-07T05:05:34.262Z" tests="8" failures="0" errors="0" time="0.304">
+    <testcase name="TC-UPD-001 status 200" time="0.309" classname="FlowAmpNfrTcUpd001Crud"/>
+    <testcase name="TC-UPD-001 Dewi Updated" time="0.309" classname="FlowAmpNfrTcUpd001Crud"/>
+    <testcase name="TC-UPD-001 Lestari Updated" time="0.309" classname="FlowAmpNfrTcUpd001Crud"/>
+    <testcase name="TC-UPD-001 totalprice Updated" time="0.309" classname="FlowAmpNfrTcUpd001Crud"/>
+    <testcase name="TC-UPD-001 depositpaid Updated" time="0.309" classname="FlowAmpNfrTcUpd001Crud"/>
+    <testcase name="TC-UPD-001 checkin Updated" time="0.309" classname="FlowAmpNfrTcUpd001Crud"/>
+    <testcase name="TC-UPD-001 checkout Updated" time="0.309" classname="FlowAmpNfrTcUpd001Crud"/>
+    <testcase name="TC-UPD-001 additionalneeds Updated" time="0.309" classname="FlowAmpNfrTcUpd001Crud"/>
+  </testsuite>
+  <testsuite name="Flow&amp;NFR / TC-PAT-001-CRUD" id="47bdc490-7b81-4f7f-b615-12acce76db46" timestamp="2026-12-07T05:05:34.262Z" tests="3" failures="0" errors="0" time="0.313">
+    <testcase name="TC-PAT-001 status 200" time="0.245" classname="FlowAmpNfrTcPat001Crud"/>
+    <testcase name="TC-PAT-001 firstname dan lastname berubah" time="0.245" classname="FlowAmpNfrTcPat001Crud"/>
+    <testcase name="TC-PAT-001 field lain tidak berubah" time="0.245" classname="FlowAmpNfrTcPat001Crud"/>
+  </testsuite>
+  <testsuite name="Flow&amp;NFR / TC-GET-007-CRUD2" id="16f6d04d-0833-4f5f-aa38-954ae955dd94" timestamp="2026-12-07T05:05:34.262Z" tests="1" failures="0" errors="0" time="0.294">
+    <testcase name="TC-FLW-001 langkah 6: data hasil PUT lalu PATCH" time="0.319" classname="FlowAmpNfrTcGet007Crud2"/>
+  </testsuite>
+  <testsuite name="Flow&amp;NFR / TC-DEL-001-CRUD" id="7a531411-a470-45eb-be48-a1e10f9ef366" timestamp="2026-12-07T05:05:34.262Z" tests="1" failures="0" errors="0" time="0.301">
+    <testcase name="TC-DEL-001 status 201" time="0.308" classname="FlowAmpNfrTcDel001Crud"/>
+  </testsuite>
+  <testsuite name="Flow&amp;NFR / TC-GET-007-CRUD3" id="6b7978e9-e744-46ec-87d4-3c358b46764d" timestamp="2026-12-07T05:05:34.262Z" tests="1" failures="0" errors="0" time="0.323">
+    <testcase name="TC-FLW-001 langkah 7: booking sudah terhapus (404)" time="0.348" classname="FlowAmpNfrTcGet007Crud3"/>
+  </testsuite>
+</testsuites>

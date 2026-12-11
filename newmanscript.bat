@@ -1,0 +1,1 @@
+newman run RestfulBookerPostman.postman_collection.json -e Local.postman_environment.json --folder "Flow&NFR" -n 3 -r cli,htmlextra,junit --reporter-htmlextra-export reports/20261202-run1.html
